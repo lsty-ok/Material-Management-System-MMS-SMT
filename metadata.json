@@ -1,0 +1,6 @@
+{
+  "name": "MMS SMT - Material Management System",
+  "description": "Sistem manajemen material SMT berbasis Kitting, QR Code, Issue to Line, dan Traceability end-to-end.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
